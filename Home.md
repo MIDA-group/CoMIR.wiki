@@ -12,4 +12,4 @@ Eliceiri's data set
 Zurich data  set
 
 ## Milestone 1
-Overview
+https://github.com/elisabethwetzer/MultiModalRegistration/milestone/1
