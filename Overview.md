@@ -7,3 +7,6 @@ Eliceiri's data set
 - to add: path
 
 Zurich data  set
+
+## Milestone 1
+Overview
