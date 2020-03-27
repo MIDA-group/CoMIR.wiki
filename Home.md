@@ -60,6 +60,8 @@ To evaluate the quality of our feature representation, we perform the following 
 - SIFT on image translation by CycleGAN: generated HE -> original HE, generated SHG -> original SHG
 - Elicieri's method
 
+Further possibilities: UMDRIT (-> content/attirbute splitting + registration of latent spaces), but it's a bit out of the story line of that we find representations that are good enough to facilitate monomodal registration.
+
 ## Evaluation of Equivariances
 Still needs some discussion.
 
