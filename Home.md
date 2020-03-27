@@ -43,5 +43,9 @@ For all three, the transformations are picked in random, but such that a third o
 
 ### Zurich data set
 
+## Evaluation of Registration
+
+Results tables can be found [here](https://docs.google.com/spreadsheets/d/1E91v8KGmwibnIe6uYzKiNUQMrGkTyB5ShEgfMMGDGJA/edit?usp=sharing)
+
 ## Milestone 1
 https://github.com/elisabethwetzer/MultiModalRegistration/milestone/1
