@@ -68,6 +68,8 @@ Still needs some discussion.
 ## Evaluation of "Channel-Control"
 Still needs some discussion. Maybe improved registration by Johan's method?
 
+## Evaluation of Hyperparameter Stability
+Still needs some discussion. 
 
 
 ## Milestone 1
