@@ -1,8 +1,6 @@
-## Data sets
-
 ### Eliceiri's data set
 
-Images are at Joakim's machine under:
+Images are at MIDA1 server under:
 **/home/elisabeth/HighRes_Splits.zip**
 
 The folder contains a few folders, and it would be great if you could do the following:
