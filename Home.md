@@ -5,7 +5,7 @@ Welcome to the MultiModalRegistration wiki!
 
 ## Data sets
 
-Eliceiri's data set
+### Eliceiri's data set
 
 Images are at Joakim's machine under:
 **/home/elisabeth/HighRes_Splits.zip**
@@ -41,7 +41,7 @@ For all three, the transformations are picked in random, but such that a third o
 
 
 
-Zurich data  set
+### Zurich data set
 
 ## Milestone 1
 https://github.com/elisabethwetzer/MultiModalRegistration/milestone/1
