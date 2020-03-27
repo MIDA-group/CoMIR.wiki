@@ -33,9 +33,9 @@ The transformations performed on the images:
 - **"Both_Transformed_and_References_Patches"**: both such rotations and translations
 
 For all three, the transformations are picked in random, but such that a third of them qualifies as "small transformations", a third as "medium" and a third as "large". 
-**"Small"** is defined by a transformation that results in an average displacement of corners <100px
-**"Medium"** is defined by a transformation that results in an average displacement of corners in [100px, 200px]
-**"Large"** is defined by a transformation that results in an average displacement of corners >200px
+- **"Small"** is defined by a transformation that results in an average displacement of corners <100px
+- **"Medium"** is defined by a transformation that results in an average displacement of corners in [100px, 200px]
+- **"Large"** is defined by a transformation that results in an average displacement of corners >200px
 
 
 
