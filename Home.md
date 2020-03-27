@@ -45,7 +45,28 @@ For all three, the transformations are picked in random, but such that a third o
 
 ## Evaluation of Registration
 
-Results tables can be found [here](https://docs.google.com/spreadsheets/d/1E91v8KGmwibnIe6uYzKiNUQMrGkTyB5ShEgfMMGDGJA/edit?usp=sharing)
+Results tables can be found [here.](https://docs.google.com/spreadsheets/d/1E91v8KGmwibnIe6uYzKiNUQMrGkTyB5ShEgfMMGDGJA/edit?usp=sharing)
+
+To evaluate the quality of our feature representation, we perform the following registration tasks:
+
+- Johan's method on latent spaces resulting of the proposed method, both ways: L1->L2, L2->1
+- Johan's method on image translation by pix2pix: generated HE -> original HE, generated SHG -> original SHG
+- Johan's method on image translation by CycleGAN: generated HE -> original HE, generated SHG -> original SHG
+- MI on latent spaces resulting of the proposed method, both ways: L1->L2, L2->1
+- MI on image translation by pix2pix: generated HE -> original HE, generated SHG -> original SHG
+- MI on image translation by CycleGAN: generated HE -> original HE, generated SHG -> original SHG
+- SIFT on latent spaces resulting of the proposed method, both ways: L1->L2, L2->1
+- SIFT on image translation by pix2pix: generated HE -> original HE, generated SHG -> original SHG
+- SIFT on image translation by CycleGAN: generated HE -> original HE, generated SHG -> original SHG
+- Elicieri's method
+
+## Evaluation of Equivariances
+Still needs some discussion.
+
+## Evaluation of "Channel-Control"
+Still needs some discussion. Maybe improved registration by Johan's method?
+
+
 
 ## Milestone 1
 https://github.com/elisabethwetzer/MultiModalRegistration/milestone/1
