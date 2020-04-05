@@ -6,10 +6,12 @@ Images are at MIDA1 server under:
 The folder contains a few folders, and it would be great if you could do the following:
 
 - **"CNN_Training"** (40 images)
+- **"CNN_Training_Crops"** (40 images)
 - **"CNN_Validation"** for any hyper parameter tuning we need for the proposed method or the GAN training. (25 images)
 - **"Registration_Tuning"** for any hyper parameter tuning of registration methods (7 images)
 
-In these folders the images are 2048x2048, each a pair of brightfield and SHG, they would belong by naming like for example "1B_A2_BF.tif" and "1B_A2_SHG.tif", so the first part is the image name and the last gives you which modality - BF or SHG. They are all perfectly registered and of the same size.
+In **"CNN_Training"** the images are 2048x2048, each a pair of brightfield and SHG, they would belong by naming like for example "1B_A2_BF.tif" and "1B_A2_SHG.tif", so the first part is the image name and the last gives you which modality - BF or SHG. They are all perfectly registered and of the same size.
+**"CNN_Training_Crops"** are 834x834 center crops of those images that we decided to all train on.
 
 For final evaluation we have the folder **"Registration_UltimateTesting"** and in there the following folders:
 
