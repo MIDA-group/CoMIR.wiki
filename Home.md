@@ -7,7 +7,12 @@ Welcome to the MultiModalRegistration wiki!
 
 - [old ECCV version](https://www.overleaf.com/project/5e50ec0e5dcd5b00011ec053) 
 
-## [[Data sets]]
+## Input [[Data sets]]
+
+## Processed data (before registration)
+- Eliceiri
+  - pix2pix: `/data2/jiahao/Registration/pytorch-CycleGAN-and-pix2pix/results/eliceiri_p2p_rotation_a2b/` and `b2a`
+  - CycleGAN: `/data2/jiahao/Registration/pytorch-CycleGAN-and-pix2pix/results/eliceiri_cyc_rotation/`
 
 ## Evaluation of Registration
 
