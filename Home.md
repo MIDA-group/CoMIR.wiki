@@ -10,9 +10,11 @@ Welcome to the MultiModalRegistration wiki!
 ## Input [[Data sets]]
 
 ## Processed data (before registration)
-- Eliceiri
+- Eliceiri data:
+  - Eliceiri's method: `where?`
   - pix2pix: `/data2/jiahao/Registration/pytorch-CycleGAN-and-pix2pix/results/eliceiri_p2p_rotation_a2b/` and `b2a`
   - CycleGAN: `/data2/jiahao/Registration/pytorch-CycleGAN-and-pix2pix/results/eliceiri_cyc_rotation/`
+  - DRIT: `...in progress`
 
 ## Evaluation of Registration
 
